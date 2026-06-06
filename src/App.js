@@ -186,7 +186,7 @@ export default function GymWebsite() {
       `}</style>
 
       {/* HERO */}
-      <section id="Home" ref={heroRef} style={{ minHeight: "100vh", display: "flex", alignItems: "center", position: "relative", overflow: "hidden" }}>
+      <section id="Home" style={{ minHeight: "100vh", display: "flex", alignItems: "center", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "absolute", inset: 0, backgroundImage: "url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600&h=900&fit=crop')", backgroundSize: "cover", backgroundPosition: "center", filter: "brightness(0.25)" }} />
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(135deg, rgba(10,10,15,0.9) 50%, rgba(200,98,42,0.08) 100%)" }} />
 
